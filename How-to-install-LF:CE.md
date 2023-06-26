@@ -1,6 +1,6 @@
 This is a very basic explanation on how to install LF:CE via github desktop (recommended) 
 
-To start first download and install Github Desktop from [here](https://desktop.github.com/) and also install [Source SDK 2013 MP](steam://install/243750)
+To start first download and install Github Desktop from [here](https://desktop.github.com/) and also install [Source SDK 2013 MP](steam://install/243750) you can copy and paste "steam://install/243750" into a new tab to automatically start the install
 
 Once github desktop is installed make sure you are signed in. If you do not have an account create one.
 
