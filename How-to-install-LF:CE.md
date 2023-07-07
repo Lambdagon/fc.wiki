@@ -1,7 +1,7 @@
 # Installation of Source SDK Base 2013 Multiplayer and GitHub Desktop
 This is a very basic explanation on how to install LF:CE via github desktop (recommended) 
 
-To start first download and install Github Desktop from [here](https://desktop.github.com/) and also install [Source SDK 2013 MP](steam://install/243750) you can copy and paste "steam://install/243750" into a new tab to automatically start the install
+To start, first download and install Github Desktop from [here](https://desktop.github.com/) and also install [Source SDK 2013 MP](steam://install/243750) you can copy and paste "steam://install/243750" into a new tab to automatically start the install
 
 ----
 
@@ -40,9 +40,9 @@ Once finished, run Source SDK Base 2013 Multiplayer at once then set your settin
 ----
 
 # Installation of the mod
-Once github desktop is installed make sure you are signed in. If you do not have an account create one.
+Once GitHub Desktop is installed and make sure you are signed in to your GitHub account. If you do not have an account create one.
 
-Next go to [the repository](https://github.com/Lambdagon/tf_coop_lambda) and click on the "Code button" then "Open with github desktop"
+Next, go to [the repository](https://github.com/Lambdagon/tf_coop_lambda) and click on the "<> Code" button, then click "Open with Github Desktop"
 
 ![image](https://github.com/Lambdagon/tf_coop_lambda/assets/76018445/8620bea5-3258-4dc3-a965-e91c219df6da)
 
