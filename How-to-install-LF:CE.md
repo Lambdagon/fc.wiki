@@ -39,6 +39,7 @@ Once finished, run Source SDK Base 2013 Multiplayer at once then set your settin
 
 ----
 
+# Installation of the mod
 Once github desktop is installed make sure you are signed in. If you do not have an account create one.
 
 Next go to [the repository](https://github.com/Lambdagon/tf_coop_lambda) and click on the "Code button" then "Open with github desktop"
