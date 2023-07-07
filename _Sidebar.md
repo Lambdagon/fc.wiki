@@ -2,6 +2,7 @@
 Follow / Subscribe Lambdagon:
 * [Twitter][lambdagon_bird]
 * [YouTube][lambdagon_yt]
+* [Discord Server][lambdagon_dsc]
 
 # Wiki and Documentations
 * [Home][home]
@@ -12,3 +13,4 @@ Follow / Subscribe Lambdagon:
 
 [lambdagon_bird]: https://twitter.com/Lambdagon
 [lambdagon_yt]: https://youtube.com/@Lambdagon
+[lambdagon_dsc]: https://discord.gg/eAfzjPquh5
