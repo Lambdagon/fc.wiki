@@ -22,5 +22,8 @@ John Freeman is the first _actual_ custom class made for LF:CE, although his exi
 
 John has a health pool of 150, and his stock weapons consist of a _12-Gauge Shotgun_, an _SMG1_, and a _Crowbar_. His speed is 250, and unlike the rest of the classes listed above, this time his speed is unique to him. His shotgun is a little slow at firing, taking around 2 seconds between firing and pumping it, and is quite inaccurate. But up close it is devastating. It does 278 at point blank to a Combine, while it does up to 139 at the same range to players. His SMG1, like the shotgun, is also really good up close. But it too lacks in range.
 ***
+# JEREMIAH (JERRY)
+![Screenshot_175](https://github.com/Lambdagon/tf_coop_lambda/assets/128150229/5653323d-4395-4f52-b943-ac8b9e96a744)
+Jeremiah, (or Jeremiah)
 
 _**(WIP)**_
