@@ -10,5 +10,6 @@ Mercenary is a class from the sourcemod "**Open Fortress**", he has a health poo
 ***
 # CIVILIAN
 ![Screenshot_173](https://github.com/Lambdagon/tf_coop_lambda/assets/128150229/76153a36-02f8-4416-9b35-6b03a08b77f4)
+
 Civilian is a class from the sourcemod "**Team Fortress 2: Classic**", he has a health pool of 200 and his tock weapons are an _Umbrella_... and that's it. Similar to TF2C, he greatly relies on his teammates' help to keep him alive. To make up for his lack of weapons, Civilian has a powerplay that heals him and every teammate around him. (This will most likely be changed later in the development of his class, as this is quite buggy at the very moment) But even with his lack of weaponry, this short, britishman's umbrella packs a punch. It swings fast, and deals a good amount of damage. So, I'd say you probably shouldn't underestimate him if you're alone with him in a closed in area.
 ***
