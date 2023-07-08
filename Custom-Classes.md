@@ -24,6 +24,7 @@ John has a health pool of 150, and his stock weapons consist of a _12-Gauge Shot
 ***
 # JEREMIAH (JERRY)
 ![Screenshot_175](https://github.com/Lambdagon/tf_coop_lambda/assets/128150229/5653323d-4395-4f52-b943-ac8b9e96a744)
+
 Jeremiah, (or Jeremiah)
 
 _**(WIP)**_
