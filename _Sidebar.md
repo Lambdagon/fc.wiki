@@ -10,13 +10,17 @@ Follow / Subscribe Lambdagon:
 * [Custom Classes][customclass]
 
 # Milestone stages of LFCEDownloader
-* [Milestone 1][lfced_m1]
+
+# Milestone 1
+* [Milestone 1 Build 1089][lfced_m1_1089]
+* [Milestone 1 Build 1133][lfced_m1_1133]
 
 [home]: https://github.com/Lambdagon/tf_coop_lambda/wiki/Home
 [howtoinstall_lfce]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE
 [customclass]: https://github.com/Lambdagon/tf_coop_lambda/wiki/Custom-Classes
 
-[lfced_m1]: https://github.com/Lambdagon/tf_coop_lambda/releases/tag/vMilestone1
+[lfced_m1_1089]: https://github.com/Lambdagon/tf_coop_lambda/releases/tag/vMilestone1.b1089
+[lfced_m1_1133]: https://github.com/Lambdagon/tf_coop_lambda/releases/tag/vMilestone1.b1133
 
 [lambdagon_bird]: https://twitter.com/Lambdagon
 [lambdagon_yt]: https://youtube.com/@Lambdagon
