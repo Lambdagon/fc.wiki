@@ -20,7 +20,7 @@ Civilian is a class from the sourcemod "**Team Fortress 2: Classic**", he has a 
 
 John Freeman is the first _actual_ custom class made for LF:CE, although his existence dates back to the LFE Custom Weapons mod. His animations were broken for a long while in LF:CE's development, which were just now fixed upon the update that was pushed just a few days ago. And with this update came some custom weapons for the class, and much more is to come for him.
 
-John has a health pool of 150, and his stock weapons consist of a _12-Gauge Shotgun_, an _SMG1_, and a _Crowbar_. His speed is 250, and unlike the rest of the classes listed above, this time his speed is unique to him. His shotgun is a little slow at firing, taking around 2 seconds between firing, and is quite inaccurate. But up close it is devastating. It does 278 at point blank to a Combine, while it does up to 139 at the same range to players. His SMG1, like the shotgun, is also really good up close. But it too lacks in range.
+John has a health pool of 150, and his stock weapons consist of a _12-Gauge Shotgun_, an _SMG1_, and a _Crowbar_. His speed is 250, and unlike the rest of the classes listed above, this time his speed is unique to him. His shotgun is a little slow at firing, taking around 2 seconds between firing and pumping it, and is quite inaccurate. But up close it is devastating. It does 278 at point blank to a Combine, while it does up to 139 at the same range to players. His SMG1, like the shotgun, is also really good up close. But it too lacks in range.
 ***
 
 _**(WIP)**_
