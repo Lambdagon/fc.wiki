@@ -3,5 +3,6 @@ Hello, this is where you will find all the information there is about the custom
 
 
 ****MERCENARY****
-https://imgur.com/UE8N4ex
+![Screenshot_172](https://github.com/Lambdagon/tf_coop_lambda/assets/128150229/eb6f870d-e37e-4cfd-b090-49fcd0977fed)
+
 Mercenary is a class from the sourcemod "**Open Fortress**", he has a health pool of 175 health and his stock weapons are a _Rocket Launcher_, a _Pistol_, and a _Crowbar_. His speed is 320 which makes him the same speed as both Medic and Spy.
