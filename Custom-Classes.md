@@ -16,5 +16,5 @@ Civilian is a class from the sourcemod "**Team Fortress 2: Classic**", he has a 
 # JOHN FREEMAN
 ![Screenshot_174](https://github.com/Lambdagon/tf_coop_lambda/assets/128150229/e088f275-cba3-47d8-b991-c09d7b403344)
 
-"It's time for me to live up to my family name and face _full life consequences!_"
+"_It's time for me to live up to my family name and face **full life consequences!**_"
 ***
