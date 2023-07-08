@@ -20,3 +20,5 @@ Civilian is a class from the sourcemod "**Team Fortress 2: Classic**", he has a 
 
 John Freeman is the first _actual_ custom class made for LF:CE, although his existence dates back to the LFE Custom Weapons mod.
 ***
+
+_**(WIP)**_
