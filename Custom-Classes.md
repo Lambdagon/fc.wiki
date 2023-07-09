@@ -33,5 +33,6 @@ Jerry has a health pool of 160 health, and his speed is 450, and that makes him 
 ***
 # ENFORCER
 ![Screenshot_176](https://github.com/Lambdagon/tf_coop_lambda/assets/128150229/beedbf65-eea7-4082-8e5e-2cd4be216d54)
+Enforcer is the latest custom class made for LF:CE, 
 
 _**(WIP)**_
