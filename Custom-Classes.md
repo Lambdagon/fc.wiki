@@ -25,6 +25,5 @@ John has a health pool of 150, and his stock weapons consist of a _12-Gauge Shot
 # JEREMIAH (JERRY)
 ![Screenshot_175](https://github.com/Lambdagon/tf_coop_lambda/assets/128150229/5653323d-4395-4f52-b943-ac8b9e96a744)
 
-Jeremiah, (or Jerry) is the second custom class made for LF:CE
-
+Jeremiah, (or Jerry) is the second custom class made for LF:CE, and unlike the rest of the classes above he has some actual lore. As said in the class select screen for him, he was an antlion tamed using _Bugbait_. He was brought in by vortigaunts and was taught how to use various equipment, such as the _Gravity Gun_, the flashlight, and more importantly... doors.
 _**(WIP)**_
