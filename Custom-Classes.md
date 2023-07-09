@@ -25,7 +25,7 @@ John has a health pool of 150, and his stock weapons consist of a _12-Gauge Shot
 # JEREMIAH (JERRY)
 ![Screenshot_175](https://github.com/Lambdagon/tf_coop_lambda/assets/128150229/5653323d-4395-4f52-b943-ac8b9e96a744)
 
-Jeremiah, (or Jerry) is the second custom class made for LF:CE, and unlike the rest of the classes above he has some actual lore. As said in the class select screen for him, he was an antlion tamed using _Bugbait_. He was brought in by vortigaunts and was taught how to use various equipment, such as the _Gravity Gun_, the flashlight, and more importantly... doors. He was also trained by group of rebels on how to drive a vehicle, and that means he canonically has a driver's license.
+Jeremiah, (or Jerry) is the second custom class made for LF:CE, and unlike the rest of the classes above he has some actual lore. As said in the class select screen for him, he is an antlion tamed using _Bugbait_. He was brought in by vortigaunts and was taught how to use various equipment, such as the _Gravity Gun_, the flashlight, and more importantly... doors. He was also trained by group of rebels on how to drive a vehicle, and that means he canonically has a driver's license.
 
 Jerry has a health pool of 160 health, and his speed is 450, and that makes him the same speed as Scout. Like the _Civilian_, Jerry is a melee based class, and that means his only weapon is his claws. But also like _Civilian_, he has a special ability. Jerry is able to jump fairly high, as is obvious due to him being an antlion. And it makes it even more obvious to the fact he only has his bare claws, because I'm not really sure those swords he has as hands can fit in the trigger of a gun. Nor am I sure he can reload one for that matter. 
 
