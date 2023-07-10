@@ -1,7 +1,7 @@
 # Installation of Source SDK Base 2013 Multiplayer and GitHub Desktop
 This is a very basic explanation on how to install LF:CE via Github Desktop (recommended) 
 
-To start, first download and install Github Desktop from [here](https://desktop.github.com/) and also install [Source SDK 2013 MP](steam://install/243750) you can copy and paste "steam://install/243750" into a new tab to automatically start the install
+To start, first download and install Github Desktop from [here](https://desktop.github.com/) and also install [Source SDK 2013 MP](steam://install/243750) you can copy and paste "steam://install/243750" into a new tab to automatically start the install. THIS ALSO REQUIRES TF2 TO BE INSTALLED
 
 ----
 
