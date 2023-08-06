@@ -34,7 +34,9 @@ Jerry has a health pool of 160 health, and his speed is 450, and that makes him 
 # ENFORCER
 ![Screenshot_176](https://github.com/Lambdagon/tf_coop_lambda/assets/128150229/beedbf65-eea7-4082-8e5e-2cd4be216d54)
 
-Enforcer is the latest custom class made for LF:CE, 
+Enforcer is the latest custom class made for LF:CE <!--Add more info about the Enforcer, Medalman.-->
+
+Concept: On Left-Click, player is forced into a grenade pull animation and are unable to move until it's played through the whole duration. Once animation is done playing give player a 30% faster movement speed and a timer is put on for 5 seconds. (Player is also forced into thirdperson for the duration) Once timer has ended, spawn an explosion on the player and inflict high knockback and damage.
 ***
 
 _**(WIP)**_
