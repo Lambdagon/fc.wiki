@@ -1,4 +1,8 @@
 # Installation of Source SDK Base 2013 Multiplayer and GitHub Desktop
+
+***Note:*** To install the mod using LFCEDownloader please refer to [this][new_wiki]: [New Tutorial][new_wiki]
+
+
 This is a very basic explanation on how to install LF:CE via Github Desktop (recommended) 
 
 To start, first download and install Github Desktop from [here](https://desktop.github.com/) and also install [Source SDK 2013 MP](steam://install/243750) you can copy and paste "steam://install/243750" into a new tab to automatically start the install. THIS ALSO REQUIRES TF2 TO BE INSTALLED
@@ -101,5 +105,4 @@ Click the "Play" button and have fun!
 
 (last edited: July 7, 2023)
 
-
-
+[new_wiki]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE-(New)
