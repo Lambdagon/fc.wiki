@@ -1,4 +1,4 @@
-# Installation of Source SDK Base 2013 Multiplayer
+# Installation of Source SDK Base 2013 Multiplayer and Team Fortress 2
 Alright, first step is to install Source SDK 2013 Base Multiplayer
 
 First, go to the "Library" tab, then click on "Games" with the down arrow to the right.
@@ -30,6 +30,20 @@ Don't worry, it might also work when your "sourcemods" directory, the Team Fortr
 Once finished, run Source SDK Base 2013 Multiplayer at once then set your settings to your likings.
 
 (sorry no screenshot)
+
+Alright, time to install Team Fortress 2.
+
+First step is go to https://store.steampowered.com/app/440 (or search for "Team Fortress 2" on your Steam client, then click Team Fortress 2)
+
+Once on the store page, click on "Play now", "Play game" or use a protocol link. (steam://install/440)
+
+![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/1ee29c67-0faa-40d8-b6ca-d3664508baff)
+
+Make sure you have enough space to download TF2, this is needed to load all TF2 contents like the main menu, weapons and the classes.
+
+Wait for the process to finish.
+
+Once installed, run TF2 once, you can customize your settings to your liking.
 
 ----
 
