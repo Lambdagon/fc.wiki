@@ -6,6 +6,7 @@ Follow / Subscribe Lambdagon:
 
 # Wiki and Documentations
 * [Home][home]
+* [How to install LF:CE (New) ][howtoinstall_lfce_new]
 * [How to install LF:CE (Old) ][howtoinstall_lfce_old]
 * [Custom Classes][customclass]
 
