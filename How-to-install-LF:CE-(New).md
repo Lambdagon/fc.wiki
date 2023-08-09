@@ -54,6 +54,7 @@ If it is a correct location, type "y" and hit enter, if it is wrong, type "n" an
 
 Wait for the process to finish.
 
+## Update using LFCEDownloader
 To update the mod / To update LFCE, run LFCEDownloader
 
 It will prompt this again.
