@@ -1,6 +1,6 @@
 # Installation of Source SDK Base 2013 Multiplayer and GitHub Desktop
 
-***Note:*** To install the mod using LFCEDownloader please refer to [this][new_wiki]: [New Tutorial][new_wiki]
+***Note:*** To install the mod using LFCEDownloader please refer to [this][new_wiki] [New Tutorial][new_wiki]
 
 
 This is a very basic explanation on how to install LF:CE via Github Desktop (recommended) 
