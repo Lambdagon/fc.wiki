@@ -46,8 +46,36 @@ Once it finishes downloading, run the application.
 
 ![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/80a933e0-e916-4b53-8e8d-6b6c99fc8b30)
 
+When it's running, it will say this. (Always remember where did you install your Steam client. My case its "D:\Steam"
+
+![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/aecc64eb-18da-43ff-98a7-035acdb4c69f)
+
+If it is a correct location, type "y" and hit enter, if it is wrong, type "n" and hit enter.
+
+Wait for the process to finish.
+
+To update the mod / To update LFCE, run LFCEDownloader
+
+It will prompt this again.
+
+![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/aecc64eb-18da-43ff-98a7-035acdb4c69f)
+
+Type "y" and hit the Enter key
+
+If this one popped up, type on "y" and hit the Enter again
+
+![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/8c58cba8-6fa1-4710-919d-2400b157f38b)
+
+Wait for the process to finish
+
+![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/28aec15a-0a96-411b-bea6-97e968302bb7)
+
+Once it's done, it should say "All done" and "Press enter to exit"
+
+![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/4da18c81-e733-4149-843e-288b10365b61)
+
+Hit on enter and you should be ready to play on the latest version.
+
 ----
 
-***This wiki is currently work in progress or WIP. Because I am on Linux as you can see at the bottom and I didn't compile the utility for Linux, so yay go me.***
-
-![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/f49fae91-3842-4c9c-a2a4-6882e86f6e9a)
+Writed by: PracticeMedicine03
