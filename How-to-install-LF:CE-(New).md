@@ -60,7 +60,7 @@ Once it finishes downloading, run the application.
 
 ![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/80a933e0-e916-4b53-8e8d-6b6c99fc8b30)
 
-When it's running, it will say this. (Always remember where did you install your Steam client. My case its "D:\Steam"
+When it's running, it will say this. (Always remember where did you install your Steam client. My case its "D:\Steam")
 
 ![image](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/aecc64eb-18da-43ff-98a7-035acdb4c69f)
 
