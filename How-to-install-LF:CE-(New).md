@@ -1,4 +1,4 @@
-# Installation of Source SDK Base 2013 Multiplayer and LFCEDownloader
+# Installation of Source SDK Base 2013 Multiplayer
 Alright, first step is to install Source SDK 2013 Base Multiplayer
 
 First, go to the "Library" tab, then click on "Games" with the down arrow to the right.
