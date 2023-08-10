@@ -1,6 +1,7 @@
 # Installation of Source SDK Base 2013 Multiplayer and GitHub Desktop
 
 ***Note:*** To install the mod using LFCEDownloader please refer to [this][new_wiki] --> [New Tutorial][new_wiki]
+***Note 2:*** People coming from EF2/TF2:I, yeah idk use this motherfucking wiki.
 
 
 This is a very basic explanation on how to install LF:CE via Github Desktop (recommended) 
@@ -76,7 +77,7 @@ Make sure to install git with "sudo apt / apt-get install git", "sudo pacman -S 
 Next, change your terminal's directory to the Steam sourcemods path.
 
 Windows: C:\Program Files (x86)\Steam\steamapps\sourcemods
-Linux ./home/user/.local/Steam/steamapps/sourcemods
+Linux: ./home/user/.local/Steam/steamapps/sourcemods
 Mac: idk
 
 Mine is installed on the D:\ drive meaning its installed on a seperate drive.
@@ -103,6 +104,6 @@ All files will be successfully downloaded, restart Steam then the mod will appea
 
 Click the "Play" button and have fun!
 
-(last edited: July 7, 2023)
+(last edited: August 10, 2023)
 
 [new_wiki]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE-(New)
