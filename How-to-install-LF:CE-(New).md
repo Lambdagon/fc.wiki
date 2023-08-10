@@ -93,4 +93,4 @@ Hit on enter and you should be ready to play on the latest version.
 
 ----
 
-Writed by: PracticeMedicine03
+Written by: PracticeMedicine03
