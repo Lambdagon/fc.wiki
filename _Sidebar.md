@@ -10,9 +10,9 @@ Follow / Subscribe Lambdagon:
 * [How to install LF:CE (Old) ][howtoinstall_lfce_old]
 * [Custom Classes][customclass]
 
-# Milestone stages of LFCEDownloader
+## Milestone stages of LFCEDownloader
 
-# Milestone 1
+### Milestone 1
 * [Milestone 1 Build 1089][lfced_m1_1089]
 * [Milestone 1 Build 1133][lfced_m1_1133]
 
