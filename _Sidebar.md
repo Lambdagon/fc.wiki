@@ -10,12 +10,6 @@ Follow / Subscribe Lambdagon:
 * [How to install LF:CE (Old) ][howtoinstall_lfce_old]
 * [Custom Classes][customclass]
 
-## Milestone stages of LFCEDownloader
-
-### Milestone 1
-* [Milestone 1 Build 1089][lfced_m1_1089]
-* [Milestone 1 Build 1133][lfced_m1_1133]
-
 [home]: https://github.com/Lambdagon/tf_coop_lambda/wiki/Home
 [howtoinstall_lfce_old]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE
 [howtoinstall_lfce_new]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE-(New)
