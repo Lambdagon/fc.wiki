@@ -47,7 +47,7 @@ Once installed, run TF2 once, you can customize your settings to your liking.
 
 ----
 
-# Installation of LFCEDownloader
+# Installation of LFCEDownloader (New)
 Since, i've released LFCEDownloader - a installer / updater utility for LF:CE, it should be easy to install the mod.
 
 First, get the utility right [here](https://github.com/Lambdagon/tf_coop_lambda/releases/tag/vPMilestone2.b1146).
@@ -68,7 +68,7 @@ If it is a correct location, type "y" and hit enter, if it is wrong, type "n" an
 
 Wait for the process to finish.
 
-## Update using LFCEDownloader
+## Update using LFCEDownloader (Old)
 To update the mod / To update LFCE, run LFCEDownloader
 
 It will prompt this again.
