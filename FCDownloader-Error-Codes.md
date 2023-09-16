@@ -1,6 +1,6 @@
 # What is FCDownloader?
 FCDownloader is a installer / updater utility for Fortress Connected made by PracticeMedicine. It was released back on July 7 / 6, 2023
-when one of the Team Fortress 2 Classic developers named "cco" gave the beta code to PracticeMedicine.
+when one of the Team Fortress 2 Classic developers named "cco" gave the beta code to PracticeMedicine. 2 months later, PracticeMedicine will release a brand new FCDownloader that is Qt-based.
 
 # List of error codes and also stop codes (theses stupid shit doesnt exist yet in the latest release)
 
