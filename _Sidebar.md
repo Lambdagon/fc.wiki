@@ -6,6 +6,7 @@ Follow / Subscribe Lambdagon:
 
 # Wiki and Documentations
 * [Home][home]
+* [FCDownloader Error Codes][fcdownloader_errorcodes]
 * [How to install FC (New) ][howtoinstall_lfce_new]
 * [How to install FC (Old) ][howtoinstall_lfce_old]
 * [Custom Classes][customclass]
@@ -13,6 +14,7 @@ Follow / Subscribe Lambdagon:
 [home]: https://github.com/Lambdagon/tf_coop_lambda/wiki/Home
 [howtoinstall_lfce_old]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE
 [howtoinstall_lfce_new]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE-(New)
+[fcdownloader_errorcodes]: https://github.com/Lambdagon/tf_coop_lambda/wiki/FCDownloader-Error-Codes
 [customclass]: https://github.com/Lambdagon/tf_coop_lambda/wiki/Custom-Classes
 
 [lfced_m1_1089]: https://github.com/Lambdagon/tf_coop_lambda/releases/tag/vMilestone1.b1089
