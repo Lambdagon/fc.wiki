@@ -47,6 +47,9 @@ Once installed, run TF2 once, you can customize your settings to your liking.
 
 ----
 
+# Installation of FCDownloader (New)
+later
+
 # Installation of LFCEDownloader (Old)
 Since, i've released LFCEDownloader - a installer / updater utility for LF:CE, it should be easy to install the mod.
 
