@@ -7,4 +7,4 @@ when one of the Team Fortress 2 Classic developers named "cco" gave the beta cod
 | Error Codes / Stop Codes | Description | Solution |
 | ----------- | ----------- | ----------- |
 | 0x0755 / FILE_DOESNT_EXIST | One of the most common issues on FCDownloader. It means when a setup or a UI/resource file for FCDownloader is missing.  | Restore the deleted file, download the file or just actually redownload the utility|
-<!--| 0x1203 / |  |-->
+<!--| 0x1203 / DEPENDENCIES_ERROR | .NET Application failed to start or libraries failed to start. Also one of the most common errors when the utility's auto updater failed to start. |-->
