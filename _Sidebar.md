@@ -13,7 +13,7 @@ Follow / Subscribe Lambdagon:
 
 [home]: https://github.com/Lambdagon/tf_coop_lambda/wiki/Home
 [howtoinstall_lfce_old]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE
-[howtoinstall_lfce_new]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE-(New)
+[howtoinstall_lfce_new]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-FC-(New)
 [fcdownloader_errorcodes]: https://github.com/Lambdagon/tf_coop_lambda/wiki/FCDownloader-Error-Codes
 [customclass]: https://github.com/Lambdagon/tf_coop_lambda/wiki/Custom-Classes
 
