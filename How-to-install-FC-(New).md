@@ -1,3 +1,5 @@
+Fortress Connected installation instructions (From here on, Fortress Connected will be shortened to "FC")
+
 # Installation of Source SDK Base 2013 Multiplayer and Team Fortress 2
 Alright, first step is to install Source SDK 2013 Base Multiplayer
 
@@ -14,7 +16,7 @@ Then, scroll down till you see Source SDK Base 2013 Multiplayer
 ![Screenshot_select-area_20230707164052](https://github.com/Lambdagon/tf_coop_lambda/assets/102203580/32eea4c1-83b6-4cfb-8f9d-92acb5346a7a)
 
 The "Source SDK Base 2013 Singleplayer" one is the Singleplayer version of Source SDK Base 2013 and is only used for Singleplayer mods.
-LF:CE and LFE are multiplayer mods, so we pick Source SDK Base 2013 Multiplayer.
+FC is a multiplayer mod, so we pick Source SDK Base 2013 Multiplayer.
 
 Once, your at its page click on the "Install" button. Make sure you have enough space for it.
 
@@ -51,7 +53,7 @@ Once installed, run TF2 once, you can customize your settings to your liking.
 later
 
 # Installation of LFCEDownloader (Old)
-Since, i've released LFCEDownloader - a installer / updater utility for LF:CE, it should be easy to install the mod.
+Since, i've released LFCEDownloader - a installer / updater utility for FC, it should be easy to install the mod.
 
 First, get the utility right [here](https://github.com/Lambdagon/tf_coop_lambda/releases/tag/vPMilestone2.b1146).
 
@@ -72,7 +74,7 @@ If it is a correct location, type "y" and hit enter, if it is wrong, type "n" an
 Wait for the process to finish.
 
 ## Update using LFCEDownloader (Old)
-To update the mod / To update LFCE, run LFCEDownloader
+To update the mod / To update FC, run LFCEDownloader
 
 It will prompt this again.
 
