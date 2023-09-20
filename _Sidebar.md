@@ -5,7 +5,7 @@
 * [FCDownloader Error Codes][fcdownloader_errorcodes]
 
 # Social Medias
-* [Discord Server][lambdagon_dsc]
+* [FC Discord Server][lambdagon_dsc]
 
 Follow / Subscribe Lambdagon:
 * [Twitter][lambdagon_bird]
