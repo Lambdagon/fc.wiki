@@ -1,14 +1,14 @@
-# Social Medias
-Follow / Subscribe Lambdagon:
-* [Twitter][lambdagon_bird]
-* [YouTube][lambdagon_yt]
-* [Discord Server][lambdagon_dsc]
-
 # Wiki and Documentations
 * [Home][home]
 * [How to install FC][howtoinstall_lfce_new]
 * [Custom Classes][customclass]
 * [FCDownloader Error Codes][fcdownloader_errorcodes]
+
+# Social Medias
+Follow / Subscribe Lambdagon:
+* [Twitter][lambdagon_bird]
+* [YouTube][lambdagon_yt]
+* [Discord Server][lambdagon_dsc]
 
 [home]: https://github.com/Lambdagon/tf_coop_lambda/wiki/Home
 [howtoinstall_lfce_old]: https://github.com/Lambdagon/tf_coop_lambda/wiki/How-to-install-LF:CE
