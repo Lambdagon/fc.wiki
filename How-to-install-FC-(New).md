@@ -50,7 +50,10 @@ Once installed, run TF2 once, you can customize your settings to your liking.
 ----
 
 # Installation of FCDownloader (New)
-later
+Download utility here:
+https://github.com/Lambdagon/fc/releases/tag/fc_downloader_10_23_2023
+
+*this section needs expanded*
 
 # Installation of LFCEDownloader (Old)
 Since, i've released LFCEDownloader - a installer / updater utility for FC, it should be easy to install the mod.
