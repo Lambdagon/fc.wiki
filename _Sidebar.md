@@ -2,7 +2,6 @@
 * [Home][home]
 * [How to install FC][howtoinstall_lfce_new]
 * [Custom Classes][customclass]
-* [FCDownloader Error Codes][fcdownloader_errorcodes]
 
 # Social Medias
 * [FC Discord Server][lambdagon_dsc]
